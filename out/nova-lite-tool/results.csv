@@ -1,0 +1,11 @@
+file,status,attempts,supplier_name,invoice_number,invoice_date,subtotal,vat_total,total,currency,line_items,input_tokens,output_tokens,cost_usd,latency_ms,errors
+01_harbour_lane_invoice.pdf,ok,1,Harbour Lane Stationery Ltd,HLS-10432,2026-09-02,135.5,27.1,162.6,GBP,3,2786,294,0.000333,3098,
+02_brightwell_energy_invoice.pdf,ok,1,Brightwell Home Energy Ltd,BHE-2026-0877,2026-08-14,691.0,48.8,739.8,GBP,3,2786,290,0.000331,3148,
+03_kestrel_print_invoice.pdf,ok,1,Kestrel Print Co.,KP-5519,2026-07-21,143.5,28.7,172.2,GBP,4,2786,331,0.000345,3120,
+04_morrow_joinery_invoice.pdf,ok,1,Morrow & Daughters Joinery Ltd,MDJ/03015,2026-08-03,774.6,154.92,929.52,GBP,2,2786,246,0.000317,2843,
+05_northgate_it_invoice.pdf,needs_review,2,Northgate IT Supplies Ltd,NIT-77120,2026-09-18,414.52,72.9,487.42,GBP,8,6172,1054,0.000873,7771,VAT from the line rates is 82.90 but vat_total is 72.90
+06_fenwick_garden_invoice.pdf,ok,1,Fenwick Garden Services,FGS-041,2026-09-29,170,0,170,GBP,3,2786,240,0.000315,2692,
+07_copper_kettle_receipt.png,ok,1,THE COPPER KETTLE CAFE,T4-118203,2026-10-06,16.38,3.27,19.65,GBP,4,2197,305,0.000287,1633,
+08_riverside_fuel_receipt.jpg,ok,1,RIVERSIDE FUEL STATION,0042-5571,2026-09-25,50.99,10.2,61.19,GBP,2,2324,253,0.00028,1443,
+09_hartley_hardware_receipt.png,ok,1,HARTLEY HARDWARE,HH-30914,2026-09-11,33.93,6.79,40.72,GBP,5,2654,363,0.000345,2187,
+10_cityline_taxi_receipt.jpg,ok,1,CITYLINE TAXIS,CL-88214,2026-10-02,20.4,0.0,20.4,GBP,2,2225,197,0.000253,1184,

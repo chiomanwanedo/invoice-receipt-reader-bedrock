@@ -1,0 +1,64 @@
+{
+  "extraction": {
+    "total": 40.72,
+    "subtotal": 33.93,
+    "supplier_vat_number": "GB 277 3051 96",
+    "prices_include_vat": true,
+    "due_date": null,
+    "currency": "GBP",
+    "doc_type": "receipt",
+    "line_items": [
+      {
+        "description": "Wood screws 4x40 (200)",
+        "quantity": 2,
+        "unit_price": 5.49,
+        "vat_rate": 20,
+        "line_total": 10.98
+      },
+      {
+        "description": "Masking tape 50m",
+        "quantity": 3,
+        "unit_price": 2.25,
+        "vat_rate": 20,
+        "line_total": 6.75
+      },
+      {
+        "description": "Paint roller set",
+        "quantity": 1,
+        "unit_price": 8.99,
+        "vat_rate": 20,
+        "line_total": 8.99
+      },
+      {
+        "description": "Dust sheets (pack of 3)",
+        "quantity": 1,
+        "unit_price": 6.5,
+        "vat_rate": 20,
+        "line_total": 6.5
+      },
+      {
+        "description": "Sandpaper assorted",
+        "quantity": 2,
+        "unit_price": 3.75,
+        "vat_rate": 20,
+        "line_total": 7.5
+      }
+    ],
+    "supplier_name": "HARTLEY HARDWARE",
+    "invoice_number": "HH-30914",
+    "vat_total": 6.79,
+    "invoice_date": "2026-09-11"
+  },
+  "meta": {
+    "file": "09_hartley_hardware_receipt.png",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "tool",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 2654,
+    "output_tokens": 363,
+    "cost_usd": 0.000345,
+    "latency_ms": 2187
+  }
+}

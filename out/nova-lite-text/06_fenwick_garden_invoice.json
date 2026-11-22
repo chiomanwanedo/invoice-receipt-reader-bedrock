@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "doc_type": "invoice",
+    "supplier_name": "Fenwick Garden Services",
+    "supplier_vat_number": null,
+    "invoice_number": "FGS-041",
+    "invoice_date": "2026-09-29",
+    "due_date": "2026-10-13",
+    "currency": "GBP",
+    "prices_include_vat": false,
+    "line_items": [
+      {
+        "description": "Lawn mowing and edging (monthly)",
+        "quantity": 1,
+        "unit_price": 85,
+        "vat_rate": 0,
+        "line_total": 85
+      },
+      {
+        "description": "Hedge trimming, front boundary",
+        "quantity": 1,
+        "unit_price": 60,
+        "vat_rate": 0,
+        "line_total": 60
+      },
+      {
+        "description": "Green waste removal",
+        "quantity": 1,
+        "unit_price": 25,
+        "vat_rate": 0,
+        "line_total": 25
+      }
+    ],
+    "subtotal": 170,
+    "vat_total": 0,
+    "total": 170
+  },
+  "meta": {
+    "file": "06_fenwick_garden_invoice.pdf",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 2433,
+    "output_tokens": 249,
+    "cost_usd": 0.000288,
+    "latency_ms": 2583
+  }
+}

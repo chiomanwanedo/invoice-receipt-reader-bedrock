@@ -1,0 +1,57 @@
+{
+  "extraction": {
+    "doc_type": "invoice",
+    "supplier_name": "Kestrel Print Co.",
+    "supplier_vat_number": "GB 655 0182 37",
+    "invoice_number": "KP-5519",
+    "invoice_date": "2026-07-21",
+    "due_date": "2026-08-20",
+    "currency": "GBP",
+    "prices_include_vat": false,
+    "line_items": [
+      {
+        "description": "Business cards, 400gsm matt (500)",
+        "quantity": 2,
+        "unit_price": 34,
+        "vat_rate": 20,
+        "line_total": 68
+      },
+      {
+        "description": "A5 flyers, double-sided (1000)",
+        "quantity": 1,
+        "unit_price": 79,
+        "vat_rate": 20,
+        "line_total": 79
+      },
+      {
+        "description": "Loyalty discount",
+        "quantity": 1,
+        "unit_price": -10,
+        "vat_rate": 20,
+        "line_total": -10
+      },
+      {
+        "description": "Courier delivery",
+        "quantity": 1,
+        "unit_price": 6.5,
+        "vat_rate": 20,
+        "line_total": 6.5
+      }
+    ],
+    "subtotal": 143.5,
+    "vat_total": 28.7,
+    "total": 172.2
+  },
+  "meta": {
+    "file": "03_kestrel_print_invoice.pdf",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 2433,
+    "output_tokens": 328,
+    "cost_usd": 0.000315,
+    "latency_ms": 2901
+  }
+}

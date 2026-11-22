@@ -1,0 +1,14 @@
+2026-11-22 17:02:32,383 INFO model amazon.nova-lite-v1:0, mode text, 10 files
+2026-11-22 17:02:35,084 INFO 01_harbour_lane_invoice.pdf: ok after 1 attempt(s), 2433 in / 299 out tokens, $0.000305
+2026-11-22 17:02:37,692 INFO 02_brightwell_energy_invoice.pdf: ok after 1 attempt(s), 2433 in / 287 out tokens, $0.000301
+2026-11-22 17:02:40,594 INFO 03_kestrel_print_invoice.pdf: ok after 1 attempt(s), 2433 in / 328 out tokens, $0.000315
+2026-11-22 17:02:43,036 INFO 04_morrow_joinery_invoice.pdf: ok after 1 attempt(s), 2433 in / 251 out tokens, $0.000289
+2026-11-22 17:02:46,963 INFO 05_northgate_it_invoice.pdf: attempt 1 failed validation: VAT from the line rates is 82.90 but vat_total is 72.90
+2026-11-22 17:02:50,505 INFO 05_northgate_it_invoice.pdf: attempt 2 failed validation: subtotal 414.52 + vat_total 82.90 != total 487.42
+2026-11-22 17:02:50,506 INFO 05_northgate_it_invoice.pdf: needs_review after 2 attempt(s), 5458 in / 1056 out tokens, $0.000813
+2026-11-22 17:02:53,089 INFO 06_fenwick_garden_invoice.pdf: ok after 1 attempt(s), 2433 in / 249 out tokens, $0.000288
+2026-11-22 17:02:54,738 INFO 07_copper_kettle_receipt.png: ok after 1 attempt(s), 1844 in / 314 out tokens, $0.000260
+2026-11-22 17:02:56,172 INFO 08_riverside_fuel_receipt.jpg: ok after 1 attempt(s), 1971 in / 262 out tokens, $0.000254
+2026-11-22 17:02:58,151 INFO 09_hartley_hardware_receipt.png: ok after 1 attempt(s), 2301 in / 372 out tokens, $0.000318
+2026-11-22 17:02:59,338 INFO 10_cityline_taxi_receipt.jpg: ok after 1 attempt(s), 1872 in / 200 out tokens, $0.000224
+2026-11-22 17:02:59,338 INFO done: 9 ok, 1 needs_review, 0 error; total $0.003367 ($0.000337 per document)

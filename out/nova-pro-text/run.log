@@ -1,0 +1,32 @@
+2026-11-22 17:12:36,416 INFO model amazon.nova-pro-v1:0, mode text, 10 files
+2026-11-22 17:12:39,868 INFO 01_harbour_lane_invoice.pdf: ok after 1 attempt(s), 2433 in / 303 out tokens, $0.004119
+2026-11-22 17:12:42,988 INFO 02_brightwell_energy_invoice.pdf: ok after 1 attempt(s), 2433 in / 299 out tokens, $0.004101
+2026-11-22 17:12:46,919 INFO 03_kestrel_print_invoice.pdf: ok after 1 attempt(s), 2433 in / 393 out tokens, $0.004526
+2026-11-22 17:12:49,841 INFO 04_morrow_joinery_invoice.pdf: ok after 1 attempt(s), 2433 in / 254 out tokens, $0.003897
+2026-11-22 17:12:54,963 INFO 05_northgate_it_invoice.pdf: attempt 1 failed validation: VAT from the line rates is 82.90 but vat_total is 72.90
+2026-11-22 17:12:59,801 INFO 05_northgate_it_invoice.pdf: attempt 2 failed validation: VAT from the line rates is 82.90 but vat_total is 72.90
+2026-11-22 17:12:59,801 INFO 05_northgate_it_invoice.pdf: needs_review after 2 attempt(s), 5466 in / 1072 out tokens, $0.011022
+2026-11-22 17:13:03,138 INFO 06_fenwick_garden_invoice.pdf: ok after 1 attempt(s), 2433 in / 267 out tokens, $0.003956
+2026-11-22 17:13:05,447 INFO 07_copper_kettle_receipt.png: ok after 1 attempt(s), 1844 in / 322 out tokens, $0.003539
+2026-11-22 17:13:07,256 INFO 08_riverside_fuel_receipt.jpg: ok after 1 attempt(s), 1971 in / 242 out tokens, $0.003321
+2026-11-22 17:13:09,992 INFO 09_hartley_hardware_receipt.png: attempt 1 failed validation: line totals add up to 40.72 but subtotal is 33.93; VAT from the line rates is 8.14 but vat_total is 6.79
+2026-11-22 17:13:12,744 INFO 09_hartley_hardware_receipt.png: attempt 2 failed validation: line totals add up to 40.72 but subtotal is 33.93; VAT from the line rates is 8.14 but vat_total is 6.79
+2026-11-22 17:13:12,744 INFO 09_hartley_hardware_receipt.png: needs_review after 2 attempt(s), 5071 in / 764 out tokens, $0.009184
+2026-11-22 17:13:14,395 INFO 10_cityline_taxi_receipt.jpg: ok after 1 attempt(s), 1872 in / 210 out tokens, $0.003065
+2026-11-22 17:13:14,396 INFO done: 8 ok, 2 needs_review, 0 error; total $0.050730 ($0.005073 per document)
+2026-11-22 17:14:05,843 INFO model amazon.nova-pro-v1:0, mode text, 10 files
+2026-11-22 17:14:09,298 INFO 01_harbour_lane_invoice.pdf: ok after 1 attempt(s), 2433 in / 303 out tokens, $0.004119
+2026-11-22 17:14:12,816 INFO 02_brightwell_energy_invoice.pdf: ok after 1 attempt(s), 2433 in / 343 out tokens, $0.004300
+2026-11-22 17:14:16,894 INFO 03_kestrel_print_invoice.pdf: ok after 1 attempt(s), 2433 in / 393 out tokens, $0.004526
+2026-11-22 17:14:20,051 INFO 04_morrow_joinery_invoice.pdf: ok after 1 attempt(s), 2433 in / 289 out tokens, $0.004056
+2026-11-22 17:14:24,762 INFO 05_northgate_it_invoice.pdf: attempt 1 failed validation: VAT from the line rates is 82.90 but vat_total is 72.90
+2026-11-22 17:14:29,663 INFO 05_northgate_it_invoice.pdf: attempt 2 failed validation: subtotal 414.52 + vat_total 82.90 != total 487.42
+2026-11-22 17:14:29,663 INFO 05_northgate_it_invoice.pdf: needs_review after 2 attempt(s), 5466 in / 1072 out tokens, $0.011022
+2026-11-22 17:14:32,893 INFO 06_fenwick_garden_invoice.pdf: ok after 1 attempt(s), 2433 in / 267 out tokens, $0.003956
+2026-11-22 17:14:35,170 INFO 07_copper_kettle_receipt.png: ok after 1 attempt(s), 1844 in / 322 out tokens, $0.003539
+2026-11-22 17:14:37,122 INFO 08_riverside_fuel_receipt.jpg: ok after 1 attempt(s), 1971 in / 242 out tokens, $0.003321
+2026-11-22 17:14:39,926 INFO 09_hartley_hardware_receipt.png: attempt 1 failed validation: line totals add up to 40.72 but subtotal is 33.93; VAT from the line rates is 8.14 but vat_total is 6.79
+2026-11-22 17:14:42,668 INFO 09_hartley_hardware_receipt.png: attempt 2 failed validation: line totals add up to 40.72 but subtotal is 33.93; VAT from the line rates is 8.14 but vat_total is 6.79
+2026-11-22 17:14:42,669 INFO 09_hartley_hardware_receipt.png: needs_review after 2 attempt(s), 5071 in / 764 out tokens, $0.009184
+2026-11-22 17:14:44,378 INFO 10_cityline_taxi_receipt.jpg: ok after 1 attempt(s), 1872 in / 210 out tokens, $0.003065
+2026-11-22 17:14:44,378 INFO done: 8 ok, 2 needs_review, 0 error; total $0.051088 ($0.005109 per document)

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.zip
+*venv/
+.venv/
+*:Zone.Identifier

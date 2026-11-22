@@ -1,0 +1,87 @@
+{
+  "extraction": {
+    "doc_type": "invoice",
+    "supplier_name": "Northgate IT Supplies Ltd",
+    "supplier_vat_number": "GB 388 4410 72",
+    "invoice_number": "NIT-77120",
+    "invoice_date": "2026-09-18",
+    "due_date": "2026-10-18",
+    "currency": "",
+    "prices_include_vat": false,
+    "line_items": [
+      {
+        "description": "USB-C docking station",
+        "quantity": 2,
+        "unit_price": 64.99,
+        "vat_rate": 20,
+        "line_total": 129.98
+      },
+      {
+        "description": "27-inch monitor",
+        "quantity": 1,
+        "unit_price": 139,
+        "vat_rate": 20,
+        "line_total": 139
+      },
+      {
+        "description": "Wireless keyboard and mouse set",
+        "quantity": 3,
+        "unit_price": 18.5,
+        "vat_rate": 20,
+        "line_total": 55.5
+      },
+      {
+        "description": "HDMI cable, 2 m",
+        "quantity": 4,
+        "unit_price": 3.25,
+        "vat_rate": 20,
+        "line_total": 13
+      },
+      {
+        "description": "Laptop stand, aluminium",
+        "quantity": 2,
+        "unit_price": 12.4,
+        "vat_rate": 20,
+        "line_total": 24.8
+      },
+      {
+        "description": "Webcam, 1080p",
+        "quantity": 1,
+        "unit_price": 24.99,
+        "vat_rate": 20,
+        "line_total": 24.99
+      },
+      {
+        "description": "Surge-protected extension, 6-way",
+        "quantity": 2,
+        "unit_price": 9.8,
+        "vat_rate": 20,
+        "line_total": 19.6
+      },
+      {
+        "description": "Screen cleaning kit",
+        "quantity": 1,
+        "unit_price": 7.65,
+        "vat_rate": 20,
+        "line_total": 7.65
+      }
+    ],
+    "subtotal": 414.52,
+    "vat_total": 72.9,
+    "total": 487.42
+  },
+  "meta": {
+    "file": "05_northgate_it_invoice.pdf",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "needs_review",
+    "attempts": 2,
+    "errors": [
+      "VAT from the line rates is 82.90 but vat_total is 72.90"
+    ],
+    "input_tokens": 5458,
+    "output_tokens": 1056,
+    "cost_usd": 0.000813,
+    "latency_ms": 7468
+  }
+}

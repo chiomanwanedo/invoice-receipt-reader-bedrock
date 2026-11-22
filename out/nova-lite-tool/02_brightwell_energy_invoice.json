@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "total": 739.8,
+    "subtotal": 691.0,
+    "supplier_vat_number": "GB 731 2290 44",
+    "prices_include_vat": false,
+    "due_date": "2026-09-13",
+    "currency": "GBP",
+    "doc_type": "invoice",
+    "line_items": [
+      {
+        "description": "Heating oil delivery, 900 litres (domestic)",
+        "quantity": 900,
+        "unit_price": 0.62,
+        "vat_rate": 5,
+        "line_total": 558.0
+      },
+      {
+        "description": "Tank level sensor (domestic)",
+        "quantity": 1,
+        "unit_price": 38.0,
+        "vat_rate": 5,
+        "line_total": 38.0
+      },
+      {
+        "description": "Boiler service call-out",
+        "quantity": 1,
+        "unit_price": 95.0,
+        "vat_rate": 20,
+        "line_total": 95.0
+      }
+    ],
+    "supplier_name": "Brightwell Home Energy Ltd",
+    "invoice_number": "BHE-2026-0877",
+    "vat_total": 48.8,
+    "invoice_date": "2026-08-14"
+  },
+  "meta": {
+    "file": "02_brightwell_energy_invoice.pdf",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "tool",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 2786,
+    "output_tokens": 290,
+    "cost_usd": 0.000331,
+    "latency_ms": 3148
+  }
+}

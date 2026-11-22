@@ -1,0 +1,67 @@
+{
+  "extraction": {
+    "doc_type": "receipt",
+    "supplier_name": "HARTLEY HARDWARE",
+    "supplier_vat_number": "GB 277 3051 96",
+    "invoice_number": "HH-30914",
+    "invoice_date": "2026-09-11",
+    "due_date": null,
+    "currency": "GBP",
+    "prices_include_vat": false,
+    "line_items": [
+      {
+        "description": "Wood screws 4x40 (200)",
+        "quantity": 2.0,
+        "unit_price": 5.49,
+        "vat_rate": 20,
+        "line_total": 10.98
+      },
+      {
+        "description": "Masking tape 50m",
+        "quantity": 3.0,
+        "unit_price": 2.25,
+        "vat_rate": 20,
+        "line_total": 6.75
+      },
+      {
+        "description": "Paint roller set",
+        "quantity": 1.0,
+        "unit_price": 8.99,
+        "vat_rate": 20,
+        "line_total": 8.99
+      },
+      {
+        "description": "Dust sheets (pack of 3)",
+        "quantity": 1.0,
+        "unit_price": 6.5,
+        "vat_rate": 20,
+        "line_total": 6.5
+      },
+      {
+        "description": "Sandpaper assorted",
+        "quantity": 2.0,
+        "unit_price": 3.75,
+        "vat_rate": 20,
+        "line_total": 7.5
+      }
+    ],
+    "subtotal": 33.93,
+    "vat_total": 6.79,
+    "total": 40.72
+  },
+  "meta": {
+    "file": "09_hartley_hardware_receipt.png",
+    "model": "amazon.nova-pro-v1:0",
+    "mode": "text",
+    "status": "needs_review",
+    "attempts": 2,
+    "errors": [
+      "line totals add up to 40.72 but subtotal is 33.93",
+      "VAT from the line rates is 8.14 but vat_total is 6.79"
+    ],
+    "input_tokens": 5071,
+    "output_tokens": 764,
+    "cost_usd": 0.009184,
+    "latency_ms": 5544
+  }
+}

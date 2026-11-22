@@ -1,0 +1,43 @@
+{
+  "extraction": {
+    "doc_type": "invoice",
+    "supplier_name": "Morrow & Daughters Joinery Ltd",
+    "supplier_vat_number": "GB 219 9804 61",
+    "invoice_number": "MDJ/03515",
+    "invoice_date": "2026-08-03",
+    "due_date": "2026-09-02",
+    "currency": "GBP",
+    "prices_include_vat": false,
+    "line_items": [
+      {
+        "description": "Fitted oak shelving, reception (labour, 2 days)",
+        "quantity": 2,
+        "unit_price": 280,
+        "vat_rate": 20,
+        "line_total": 560
+      },
+      {
+        "description": "Oak boards and fixings",
+        "quantity": 1,
+        "unit_price": 214.6,
+        "vat_rate": 20,
+        "line_total": 214.6
+      }
+    ],
+    "subtotal": 774.6,
+    "vat_total": 154.92,
+    "total": 929.52
+  },
+  "meta": {
+    "file": "04_morrow_joinery_invoice.pdf",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 2433,
+    "output_tokens": 251,
+    "cost_usd": 0.000289,
+    "latency_ms": 2441
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "doc_type": "invoice",
+    "supplier_name": "Harbour Lane Stationery Ltd",
+    "supplier_vat_number": "GB 482 7731 09",
+    "invoice_number": "HLS-10432",
+    "invoice_date": "2026-09-02",
+    "due_date": "2026-10-02",
+    "currency": "GBP",
+    "prices_include_vat": false,
+    "line_items": [
+      {
+        "description": "A4 copier paper, 80gsm (box of 5 reams)",
+        "quantity": 4,
+        "unit_price": 21.5,
+        "vat_rate": 20,
+        "line_total": 86
+      },
+      {
+        "description": "Black gel pens (pack of 12)",
+        "quantity": 6,
+        "unit_price": 4.75,
+        "vat_rate": 20,
+        "line_total": 28.5
+      },
+      {
+        "description": "Lever arch files, assorted",
+        "quantity": 10,
+        "unit_price": 2.1,
+        "vat_rate": 20,
+        "line_total": 21
+      }
+    ],
+    "subtotal": 135.5,
+    "vat_total": 27.1,
+    "total": 162.6
+  },
+  "meta": {
+    "file": "01_harbour_lane_invoice.pdf",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 2433,
+    "output_tokens": 299,
+    "cost_usd": 0.000305,
+    "latency_ms": 2700
+  }
+}

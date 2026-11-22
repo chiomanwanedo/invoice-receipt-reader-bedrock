@@ -1,0 +1,43 @@
+{
+  "extraction": {
+    "doc_type": "receipt",
+    "supplier_name": "RIVERSIDE FUEL STATION",
+    "supplier_vat_number": "GB 512 6670 13",
+    "invoice_number": "0042-5571",
+    "invoice_date": "2026-09-25",
+    "due_date": null,
+    "currency": "GBP",
+    "prices_include_vat": true,
+    "line_items": [
+      {
+        "description": "Unleaded pump 4 (litres) 38.52 @ 1.459",
+        "quantity": 38.52,
+        "unit_price": 1.459,
+        "vat_rate": 20,
+        "line_total": 56.2
+      },
+      {
+        "description": "Screenwash 5L 1 @ 4.99",
+        "quantity": 1,
+        "unit_price": 4.99,
+        "vat_rate": 20,
+        "line_total": 4.99
+      }
+    ],
+    "subtotal": 50.99,
+    "vat_total": 10.2,
+    "total": 61.19
+  },
+  "meta": {
+    "file": "08_riverside_fuel_receipt.jpg",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 1971,
+    "output_tokens": 262,
+    "cost_usd": 0.000254,
+    "latency_ms": 1433
+  }
+}

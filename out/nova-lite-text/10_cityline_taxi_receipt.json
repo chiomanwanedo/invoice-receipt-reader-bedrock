@@ -1,0 +1,43 @@
+{
+  "extraction": {
+    "doc_type": "receipt",
+    "supplier_name": "CITYLINE TAXIS",
+    "supplier_vat_number": null,
+    "invoice_number": "CL-88214",
+    "invoice_date": "2026-10-02",
+    "due_date": null,
+    "currency": "GBP",
+    "prices_include_vat": true,
+    "line_items": [
+      {
+        "description": "Fare: Kings Cross to Islington",
+        "quantity": 1,
+        "unit_price": 18.4,
+        "vat_rate": 0,
+        "line_total": 18.4
+      },
+      {
+        "description": "Late-night supplement",
+        "quantity": 1,
+        "unit_price": 2,
+        "vat_rate": 0,
+        "line_total": 2
+      }
+    ],
+    "subtotal": 20.4,
+    "vat_total": 0,
+    "total": 20.4
+  },
+  "meta": {
+    "file": "10_cityline_taxi_receipt.jpg",
+    "model": "amazon.nova-lite-v1:0",
+    "mode": "text",
+    "status": "ok",
+    "attempts": 1,
+    "errors": [],
+    "input_tokens": 1872,
+    "output_tokens": 200,
+    "cost_usd": 0.000224,
+    "latency_ms": 1185
+  }
+}
